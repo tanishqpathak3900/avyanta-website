@@ -20,3 +20,12 @@ python3 -m http.server 8080 --directory public --bind 127.0.0.1
 ## Deployment and review
 
 Vercel serves `public/` as a static site from this repository. There are no dependencies or build commands. Keep the draft at its Vercel address. The page requests no indexing. The intended review covers all five examples, the stock-alert link, keyboard navigation and the mobile layout.
+
+### Branch review checklist
+
+The GitHub repository is now connected to the existing Vercel Hobby project. Review the branch deployment from the pull request before merging into `main`.
+
+- On a narrow phone screen, check that the navigation, headings and order slip fit without horizontal scrolling.
+- Follow **Explore stock alerts** and open each of the five examples.
+- On a desktop, check keyboard focus, the changing order slip and the placeholder contact link.
+- After merging, confirm that the production deployment completes and the public draft still loads.
